@@ -1,0 +1,9 @@
+# /etc/rancher/rke2/config.yaml  (server node)
+token: CHANGE_ME
+tls-san:
+  - rke2.example.internal
+cni: canal
+write-kubeconfig-mode: "0640"
+profile: cis
+etcd-snapshot-schedule-cron: "0 */6 * * *"
+etcd-snapshot-retention: 20
